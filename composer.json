@@ -1,0 +1,56 @@
+{
+    "name": "laymont/container-repair-cedex",
+    "description": "Laravel package for ISO 9897 (CEDEX) container repair management with DDD architecture",
+    "keywords": [
+        "laravel",
+        "container",
+        "repair",
+        "cedex",
+        "iso-9897",
+        "shipping",
+        "ddd"
+    ],
+    "homepage": "https://github.com/laymont/container-repair-cedex",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Laymont",
+            "email": "info@laymont.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "pestphp/pest": "^3.0",
+        "laravel/pint": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Laymont\\Cedex\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Laymont\\Cedex\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Laymont\\Cedex\\Infrastructure\\CedexServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

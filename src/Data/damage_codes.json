@@ -1,0 +1,30 @@
+{
+    "BR": {
+        "code": "BR",
+        "description": "Broken"
+    },
+    "CR": {
+        "code": "CR",
+        "description": "Cracked"
+    },
+    "DN": {
+        "code": "DN",
+        "description": "Dented"
+    },
+    "HO": {
+        "code": "HO",
+        "description": "Hole"
+    },
+    "MT": {
+        "code": "MT",
+        "description": "Missing"
+    },
+    "RP": {
+        "code": "RP",
+        "description": "Rust Perforation"
+    },
+    "WR": {
+        "code": "WR",
+        "description": "Warping"
+    }
+}
